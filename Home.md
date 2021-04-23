@@ -1,3 +1,3 @@
 # Welcome to the Loan-Defaulters wiki!
 
-[[/files/Solution_1.pdf|ALT TEXT]]
+[[https://github.com/daveachyut/Loan-Defaulters/files/Soluiton_1.pdf|alt=Solution 1]]
